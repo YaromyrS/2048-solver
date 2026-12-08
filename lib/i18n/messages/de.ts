@@ -25,6 +25,7 @@ const de: Messages = {
       'Standardmäßig spielt die KI bis **1024** und vermeidet eine 2048, die in vielen Versionen das Spiel beendet. Das lässt sich unter **Erweiterte Einstellungen** ändern.',
     hintContinue:
       'Mitten im Spiel? Mit **Spiel fortsetzen** stellst du dein aktuelles Spielfeld nach oder importierst einen Screenshot davon.',
+    github: 'Quellcode auf GitHub',
   },
   demo: {
     label: 'Demo',
@@ -154,12 +155,6 @@ const de: Messages = {
       'Die KI spielt bis {cap} und bildet die {next}, die das Spiel beendet, nur wenn kein anderer Zug bleibt.',
   },
   footer: {
-    credit: 'Umgesetzt von **FlexDev**',
-    links: 'Projektlinks',
-    donate: 'Dieses Projekt unterstützen',
-    donateTitle: 'Beliebigen Betrag über monobank spenden',
-    bug: 'Fehler melden',
-    source: 'Quellcode auf GitHub',
     language: 'Sprache',
   },
 };

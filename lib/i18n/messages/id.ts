@@ -24,6 +24,7 @@ const id: Messages = {
       'Secara bawaan AI bermain sampai **1024** dan menghindari membuat 2048, yang di banyak versi mengakhiri permainan. Ubah ini di **Pengaturan lanjutan**.',
     hintContinue:
       'Sudah di tengah permainan? Gunakan **Lanjutkan permainan** untuk membuat ulang papanmu, atau impor tangkapan layarnya.',
+    github: 'Kode sumber di GitHub',
   },
   demo: {
     label: 'Demo',
@@ -152,12 +153,6 @@ const id: Messages = {
       'AI bermain sampai {cap} dan hanya membentuk {next}, yang mengakhiri permainan, jika tidak ada langkah lain.',
   },
   footer: {
-    credit: 'Dibuat oleh **FlexDev**',
-    links: 'Tautan proyek',
-    donate: 'Dukung proyek ini',
-    donateTitle: 'Donasi berapa pun lewat monobank',
-    bug: 'Laporkan bug',
-    source: 'Kode sumber di GitHub',
     language: 'Bahasa',
   },
 };

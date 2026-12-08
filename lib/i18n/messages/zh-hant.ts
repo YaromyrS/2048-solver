@@ -24,6 +24,7 @@ const zhHant: Messages = {
     hintLimit:
       'AI 預設最多玩到 **1024**，並避免合成 2048，因為在許多版本中這會結束遊戲。可以在**進階設定**中更改。',
     hintContinue: '已經玩到一半？使用**繼續遊戲**重建目前的盤面，或匯入盤面截圖。',
+    github: 'GitHub 原始碼',
   },
   demo: {
     label: '示範',
@@ -147,12 +148,6 @@ const zhHant: Messages = {
     hintCap: 'AI 會玩到 {cap}，只有在沒有其他步可走時，才會合成結束遊戲的 {next}。',
   },
   footer: {
-    credit: '製作：**FlexDev**',
-    links: '專案連結',
-    donate: '支持這個專案',
-    donateTitle: '透過 monobank 捐贈任意金額',
-    bug: '回報錯誤',
-    source: 'GitHub 原始碼',
     language: '語言',
   },
 };

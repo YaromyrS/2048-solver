@@ -41,7 +41,6 @@ export async function generateMetadata({ params }: LangParams): Promise<Metadata
     title: t.meta.title,
     description: t.meta.description,
     applicationName: SITE_NAME,
-    authors: [{ name: 'FlexDev' }],
     // Every version names itself canonical and lists all the others, so search
     // engines show each searcher their own language. The old domain and preview
     // deployments point here too.

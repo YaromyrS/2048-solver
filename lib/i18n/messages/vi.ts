@@ -24,6 +24,7 @@ const vi: Messages = {
       'Mặc định, AI chơi đến **1024** và tránh tạo ô 2048, vì ở nhiều phiên bản ô này sẽ kết thúc ván. Bạn có thể đổi trong **Cài đặt nâng cao**.',
     hintContinue:
       'Đang chơi dở? Dùng **Tiếp tục ván** để dựng lại bàn chơi hiện tại, hoặc nhập ảnh chụp màn hình.',
+    github: 'Mã nguồn trên GitHub',
   },
   demo: {
     label: 'Demo',
@@ -151,12 +152,6 @@ const vi: Messages = {
       'AI chơi đến {cap} và chỉ tạo ô {next} (sẽ kết thúc ván) khi không còn nước nào khác.',
   },
   footer: {
-    credit: 'Thực hiện bởi **FlexDev**',
-    links: 'Liên kết dự án',
-    donate: 'Ủng hộ dự án này',
-    donateTitle: 'Quyên góp số tiền bất kỳ qua monobank',
-    bug: 'Báo lỗi',
-    source: 'Mã nguồn trên GitHub',
     language: 'Ngôn ngữ',
   },
 };

@@ -28,6 +28,7 @@ const tr: Messages = {
       'Varsayılan olarak yapay zekâ **1024**’e kadar oynar ve birçok sürümde oyunu bitiren 2048’i oluşturmaktan kaçınır. Bunu **Gelişmiş ayarlar** bölümünden değiştirebilirsin.',
     hintContinue:
       'Oyunun ortasında mısın? Mevcut tahtanı yeniden oluşturmak için **Oyuna devam et** düğmesini kullan ya da ekran görüntüsünü içe aktar.',
+    github: 'GitHub’daki kaynak kod',
   },
   demo: {
     label: 'Demo',
@@ -155,12 +156,6 @@ const tr: Messages = {
       'Yapay zekâ en fazla {cap} değerine kadar oynar ve oyunu bitiren {next} karosunu yalnızca başka hamle kalmadığında oluşturur.',
   },
   footer: {
-    credit: 'Geliştiren: **FlexDev**',
-    links: 'Proje bağlantıları',
-    donate: 'Bu projeyi destekle',
-    donateTitle: 'monobank üzerinden istediğin miktarda bağış yap',
-    bug: 'Hata bildir',
-    source: 'GitHub’daki kaynak kod',
     language: 'Dil',
   },
 };

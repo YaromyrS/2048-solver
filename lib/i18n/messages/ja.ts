@@ -24,6 +24,7 @@ const ja: Messages = {
       '初期設定では、AIは**1024**まで進め、2048を作るのは避けます。多くのバージョンでは2048ができるとゲームが終わるためです。**詳細設定**で変更できます。',
     hintContinue:
       'ゲームの途中ですか？**途中から続ける**で今の盤面を再現するか、スクリーンショットを読み込んでください。',
+    github: 'GitHubのソースコード',
   },
   demo: {
     label: 'デモ',
@@ -150,12 +151,6 @@ const ja: Messages = {
     hintCap: 'AIは{cap}まで進め、ほかに手がない場合だけ、ゲームが終わる{next}を作ります。',
   },
   footer: {
-    credit: '制作：**FlexDev**',
-    links: 'プロジェクトのリンク',
-    donate: 'このプロジェクトを支援',
-    donateTitle: 'monobankで好きな金額を寄付',
-    bug: 'バグを報告',
-    source: 'GitHubのソースコード',
     language: '言語',
   },
 };
