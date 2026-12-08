@@ -6,6 +6,7 @@ import { Board } from '@/components/Board';
 import { ConfirmDialog } from '@/components/ConfirmDialog';
 import { DirectionArrow } from '@/components/DirectionArrow';
 import { useMessages } from '@/components/I18nProvider';
+import { GitHubIcon } from '@/components/icons';
 import { LandingDemo } from '@/components/LandingDemo';
 import { LandingInfo } from '@/components/LandingInfo';
 import { MenuButton } from '@/components/MenuButton';
@@ -28,7 +29,7 @@ import {
 import { format } from '@/lib/i18n/format';
 import { computeBestMove, prepareSolver } from '@/lib/solver/client';
 import { type MoveSuggestion } from '@/lib/solver/expectimax';
-import { BUG_REPORT_URL, DONATE_URL, REPO_URL, SITE_NAME } from '@/lib/site';
+import { REPO_URL, SITE_NAME } from '@/lib/site';
 import type { BoardReading } from '@/lib/vision/readBoard';
 
 type Phase = 'landing' | 'setup' | 'continue' | 'proposal' | 'gameover';
@@ -320,6 +321,19 @@ export function SolverApp({ languageSwitcher }: SolverAppProps) {
       )}
 
       {phase === 'landing' && (
+        <div className="landing-bar">
+          <a
+            className="icon-link"
+            href={REPO_URL}
+            aria-label={t.landing.github}
+            title={t.landing.github}
+          >
+            <GitHubIcon />
+          </a>
+        </div>
+      )}
+
+      {phase === 'landing' && (
         <div className="landing">
           <h1 className="landing__title">{SITE_NAME}</h1>
           <p className="landing__subtitle">{t.tagline}</p>
@@ -486,29 +500,9 @@ export function SolverApp({ languageSwitcher }: SolverAppProps) {
         </div>
       )}
 
-      <footer className="footer">
-        {phase === 'landing' && languageSwitcher}
-        <p className="footer__credit">
-          <Rich text={t.footer.credit} />
-        </p>
-        {/* New tab, so following a link mid-game never loses the board. */}
-        <nav className="footer__links" aria-label={t.footer.links}>
-          <a
-            href={DONATE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            title={t.footer.donateTitle}
-          >
-            {t.footer.donate}
-          </a>
-          <a href={BUG_REPORT_URL} target="_blank" rel="noopener noreferrer">
-            {t.footer.bug}
-          </a>
-          <a href={REPO_URL} target="_blank" rel="noopener noreferrer">
-            {t.footer.source}
-          </a>
-        </nav>
-      </footer>
+      {phase === 'landing' && languageSwitcher && (
+        <footer className="footer">{languageSwitcher}</footer>
+      )}
 
       {pending && (
         <ConfirmDialog

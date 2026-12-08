@@ -35,6 +35,7 @@ const en = {
       'By default AI plays up to **1024** and avoids making a 2048, which ends the game in many versions. Change this in **Advanced settings**.',
     hintContinue:
       'Already mid-game? Use **Continue Game** to recreate your current board, or import a screenshot of it.',
+    github: 'Source on GitHub',
   },
   demo: {
     label: 'Demo',
@@ -167,12 +168,6 @@ const en = {
       'The solver plays up to {cap} and only forms {next} — which ends the game — when no other move exists.',
   },
   footer: {
-    credit: 'Implemented by **FlexDev**',
-    links: 'Project links',
-    donate: 'Support this project',
-    donateTitle: 'Donate any amount via monobank',
-    bug: 'Report a bug',
-    source: 'Source on GitHub',
     language: 'Language',
   },
 };

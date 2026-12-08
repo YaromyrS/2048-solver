@@ -29,6 +29,7 @@ const ko: Messages = {
       '기본적으로 AI는 **1024**까지 플레이하고, 많은 버전에서 게임을 끝내는 2048은 만들지 않습니다. **고급 설정**에서 바꿀 수 있습니다.',
     hintContinue:
       '게임 중간인가요? **이어서 하기**로 지금 보드를 다시 만들거나 스크린샷을 가져오세요.',
+    github: 'GitHub 소스 코드',
   },
   demo: {
     label: '데모',
@@ -154,12 +155,6 @@ const ko: Messages = {
     hintCap: 'AI는 {cap}까지 플레이하고, 다른 수가 없을 때만 게임을 끝내는 {next} 타일을 만듭니다.',
   },
   footer: {
-    credit: '제작: **FlexDev**',
-    links: '프로젝트 링크',
-    donate: '이 프로젝트 후원하기',
-    donateTitle: 'monobank로 원하는 금액 후원',
-    bug: '버그 신고',
-    source: 'GitHub 소스 코드',
     language: '언어',
   },
 };

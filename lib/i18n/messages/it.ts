@@ -24,6 +24,7 @@ const it: Messages = {
       'Di default l’IA gioca fino a **1024** ed evita di formare un 2048, che in molte versioni chiude la partita. Puoi cambiarlo in **Impostazioni avanzate**.',
     hintContinue:
       'Sei a metà partita? Usa **Continua partita** per ricreare la griglia attuale o importane uno screenshot.',
+    github: 'Codice su GitHub',
   },
   demo: {
     label: 'Demo',
@@ -153,12 +154,6 @@ const it: Messages = {
       'L’IA gioca fino a {cap} e forma il {next}, che chiude la partita, solo quando non c’è altra mossa.',
   },
   footer: {
-    credit: 'Realizzato da **FlexDev**',
-    links: 'Link del progetto',
-    donate: 'Sostieni questo progetto',
-    donateTitle: 'Dona l’importo che vuoi tramite monobank',
-    bug: 'Segnala un bug',
-    source: 'Codice su GitHub',
     language: 'Lingua',
   },
 };

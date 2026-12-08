@@ -31,6 +31,7 @@ const pt: Messages = {
       'Por padrão, a IA joga até **1024** e evita formar um 2048, que encerra o jogo em muitas versões. Mude isso em **Configurações avançadas**.',
     hintContinue:
       'Já está no meio do jogo? Use **Continuar jogo** para recriar seu tabuleiro atual ou importe uma captura de tela dele.',
+    github: 'Código no GitHub',
   },
   demo: {
     label: 'Demo',
@@ -158,12 +159,6 @@ const pt: Messages = {
       'A IA joga até {cap} e só forma o {next}, que encerra o jogo, quando não existe outra jogada.',
   },
   footer: {
-    credit: 'Feito por **FlexDev**',
-    links: 'Links do projeto',
-    donate: 'Apoie este projeto',
-    donateTitle: 'Doe qualquer valor via monobank',
-    bug: 'Relatar um bug',
-    source: 'Código no GitHub',
     language: 'Idioma',
   },
 };

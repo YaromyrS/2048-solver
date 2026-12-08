@@ -943,7 +943,7 @@ body {
   margin: 0;
 }
 
-/* ---- footer ---- */
+/* ---- footer (start screen only: holds the language switcher) ---- */
 .footer {
   margin-top: auto;
   padding-top: 26px;
@@ -956,38 +956,36 @@ body {
   text-align: center;
 }
 
-.footer__credit {
-  margin: 0;
-}
-
-.footer__links {
+/* ---- GitHub link (start screen, top right) ---- */
+.landing-bar {
+  width: 100%;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 4px 16px;
+  justify-content: flex-end;
+  /* on wide screens the link sits in the hero's top margin, so the title
+     doesn't move; above the hero so its whole tap area stays clickable */
+  margin-bottom: -44px;
+  position: relative;
+  z-index: 1;
 }
 
-.footer__links a {
+.icon-link {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  color: var(--text);
+  transition: color 0.12s ease, background 0.12s ease;
+}
+
+.icon-link:hover {
   color: var(--accent);
-  font-weight: 700;
-  text-decoration: none;
-  /* at least a 24px-tall tap target (WCAG 2.5.8) */
-  display: inline-block;
-  padding: 4px 2px;
+  background: var(--accent-soft);
 }
 
-.footer__links a:hover {
-  text-decoration: underline;
-}
-
-.footer__links a:focus-visible {
+.icon-link:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 2px;
-  border-radius: 4px;
-}
-
-.footer strong {
-  color: var(--text);
 }
 
 /* ---- language switcher (footer, start screen only) ---- */
@@ -1117,6 +1115,9 @@ body:lang(vi) :is(.landing__title, .topbar__title, .board, .tile) {
   :root {
     --gap: 8px;
   }
+  /* the title spans the screen, so the GitHub link gets its own row */
+  .landing-bar { margin-bottom: 0; }
+  .landing-bar + .landing { margin-top: 0; }
   .landing__title { font-size: 44px; }
   .topbar__title { font-size: 24px; }
   .btn { padding: 12px 22px; font-size: 16px; }

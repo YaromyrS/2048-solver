@@ -46,6 +46,7 @@ const fr: Messages = frenchSpacing({
       'Par défaut, l’IA joue jusqu’à **1024** et évite de former un 2048, qui met fin à la partie dans beaucoup de versions. Modifiez-le dans **Paramètres avancés**.',
     hintContinue:
       'Déjà en cours de partie ? Utilisez **Reprendre une partie** pour recréer votre grille actuelle, ou importez-en une capture d’écran.',
+    github: 'Code source sur GitHub',
   },
   demo: {
     label: 'Démo',
@@ -174,12 +175,6 @@ const fr: Messages = frenchSpacing({
       'L’IA joue jusqu’à {cap} et ne forme le {next}, qui termine la partie, que lorsqu’il n’y a pas d’autre coup.',
   },
   footer: {
-    credit: 'Réalisé par **FlexDev**',
-    links: 'Liens du projet',
-    donate: 'Soutenir ce projet',
-    donateTitle: 'Faire un don du montant de votre choix via monobank',
-    bug: 'Signaler un bug',
-    source: 'Code source sur GitHub',
     language: 'Langue',
   },
 });
