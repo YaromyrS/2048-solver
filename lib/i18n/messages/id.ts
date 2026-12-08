@@ -25,6 +25,8 @@ const id: Messages = {
     hintContinue:
       'Sudah di tengah permainan? Gunakan **Lanjutkan permainan** untuk membuat ulang papanmu, atau impor tangkapan layarnya.',
     github: 'Kode sumber di GitHub',
+    donate: 'Dukung proyek ini',
+    donateTitle: 'Donasi berapa pun lewat monobank',
   },
   demo: {
     label: 'Demo',

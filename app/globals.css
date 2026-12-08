@@ -956,13 +956,14 @@ body {
   text-align: center;
 }
 
-/* ---- GitHub link (start screen, top right) ---- */
+/* ---- donate and GitHub links (start screen, top right) ---- */
 .landing-bar {
   width: 100%;
   display: flex;
   justify-content: flex-end;
-  /* on wide screens the link sits in the hero's top margin, so the title
-     doesn't move; above the hero so its whole tap area stays clickable */
+  gap: 4px;
+  /* on wide screens the links sit in the hero's top margin, so the title
+     doesn't move; above the hero so their whole tap area stays clickable */
   margin-bottom: -44px;
   position: relative;
   z-index: 1;
@@ -1115,7 +1116,7 @@ body:lang(vi) :is(.landing__title, .topbar__title, .board, .tile) {
   :root {
     --gap: 8px;
   }
-  /* the title spans the screen, so the GitHub link gets its own row */
+  /* the title spans the screen, so the links get their own row */
   .landing-bar { margin-bottom: 0; }
   .landing-bar + .landing { margin-top: 0; }
   .landing__title { font-size: 44px; }
