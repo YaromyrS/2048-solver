@@ -30,6 +30,8 @@ const ko: Messages = {
     hintContinue:
       '게임 중간인가요? **이어서 하기**로 지금 보드를 다시 만들거나 스크린샷을 가져오세요.',
     github: 'GitHub 소스 코드',
+    donate: '이 프로젝트 후원하기',
+    donateTitle: 'monobank로 원하는 금액 후원',
   },
   demo: {
     label: '데모',

@@ -26,6 +26,8 @@ const es: Messages = {
     hintContinue:
       '¿Ya vas a mitad de partida? Usa **Continuar partida** para recrear tu tablero actual o importa una captura de pantalla.',
     github: 'Código en GitHub',
+    donate: 'Apoya este proyecto',
+    donateTitle: 'Dona la cantidad que quieras con monobank',
   },
   demo: {
     label: 'Demo',

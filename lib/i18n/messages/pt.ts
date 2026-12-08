@@ -32,6 +32,8 @@ const pt: Messages = {
     hintContinue:
       'Já está no meio do jogo? Use **Continuar jogo** para recriar seu tabuleiro atual ou importe uma captura de tela dele.',
     github: 'Código no GitHub',
+    donate: 'Apoie este projeto',
+    donateTitle: 'Doe qualquer valor via monobank',
   },
   demo: {
     label: 'Demo',

@@ -81,6 +81,26 @@ export function PlayIcon() {
 }
 
 /**
+ * A filled heart for the donation link, drawn to match the weight of the
+ * GitHub mark beside it. Decorative: the link carries the accessible name.
+ */
+export function HeartIcon() {
+  return (
+    <svg
+      className="icon"
+      viewBox="0 0 24 24"
+      width="24"
+      height="24"
+      fill="currentColor"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path d="M12 20.6C11.6 20.3 2.5 14.4 2.5 8.6 2.5 5.6 4.8 3.5 7.4 3.5c1.9 0 3.7 1.1 4.6 2.8.9-1.7 2.7-2.8 4.6-2.8 2.6 0 4.9 2.1 4.9 5.1 0 5.8-9.1 11.7-9.5 12z" />
+    </svg>
+  );
+}
+
+/**
  * GitHub's mark (filled, unlike the line icons above), for the link to the
  * source code. Decorative: the link carries the accessible name.
  */

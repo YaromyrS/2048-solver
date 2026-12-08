@@ -25,6 +25,8 @@ const it: Messages = {
     hintContinue:
       'Sei a metà partita? Usa **Continua partita** per ricreare la griglia attuale o importane uno screenshot.',
     github: 'Codice su GitHub',
+    donate: 'Sostieni questo progetto',
+    donateTitle: 'Dona l’importo che vuoi tramite monobank',
   },
   demo: {
     label: 'Demo',

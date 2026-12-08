@@ -36,6 +36,8 @@ const en = {
     hintContinue:
       'Already mid-game? Use **Continue Game** to recreate your current board, or import a screenshot of it.',
     github: 'Source on GitHub',
+    donate: 'Support this project',
+    donateTitle: 'Donate any amount via monobank',
   },
   demo: {
     label: 'Demo',

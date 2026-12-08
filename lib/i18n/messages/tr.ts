@@ -29,6 +29,8 @@ const tr: Messages = {
     hintContinue:
       'Oyunun ortasında mısın? Mevcut tahtanı yeniden oluşturmak için **Oyuna devam et** düğmesini kullan ya da ekran görüntüsünü içe aktar.',
     github: 'GitHub’daki kaynak kod',
+    donate: 'Bu projeyi destekle',
+    donateTitle: 'monobank üzerinden istediğin miktarda bağış yap',
   },
   demo: {
     label: 'Demo',

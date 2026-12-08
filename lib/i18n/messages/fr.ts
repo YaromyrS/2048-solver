@@ -47,6 +47,8 @@ const fr: Messages = frenchSpacing({
     hintContinue:
       'Déjà en cours de partie ? Utilisez **Reprendre une partie** pour recréer votre grille actuelle, ou importez-en une capture d’écran.',
     github: 'Code source sur GitHub',
+    donate: 'Soutenir ce projet',
+    donateTitle: 'Faire un don du montant de votre choix via monobank',
   },
   demo: {
     label: 'Démo',

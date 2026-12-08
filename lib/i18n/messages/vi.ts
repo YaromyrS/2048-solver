@@ -25,6 +25,8 @@ const vi: Messages = {
     hintContinue:
       'Đang chơi dở? Dùng **Tiếp tục ván** để dựng lại bàn chơi hiện tại, hoặc nhập ảnh chụp màn hình.',
     github: 'Mã nguồn trên GitHub',
+    donate: 'Ủng hộ dự án này',
+    donateTitle: 'Quyên góp số tiền bất kỳ qua monobank',
   },
   demo: {
     label: 'Demo',

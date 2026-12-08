@@ -25,6 +25,8 @@ const ja: Messages = {
     hintContinue:
       'ゲームの途中ですか？**途中から続ける**で今の盤面を再現するか、スクリーンショットを読み込んでください。',
     github: 'GitHubのソースコード',
+    donate: 'このプロジェクトを支援',
+    donateTitle: 'monobankで好きな金額を寄付',
   },
   demo: {
     label: 'デモ',

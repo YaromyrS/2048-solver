@@ -26,6 +26,8 @@ const de: Messages = {
     hintContinue:
       'Mitten im Spiel? Mit **Spiel fortsetzen** stellst du dein aktuelles Spielfeld nach oder importierst einen Screenshot davon.',
     github: 'Quellcode auf GitHub',
+    donate: 'Dieses Projekt unterstützen',
+    donateTitle: 'Beliebigen Betrag über monobank spenden',
   },
   demo: {
     label: 'Demo',

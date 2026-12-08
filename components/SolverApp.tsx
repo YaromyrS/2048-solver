@@ -6,7 +6,7 @@ import { Board } from '@/components/Board';
 import { ConfirmDialog } from '@/components/ConfirmDialog';
 import { DirectionArrow } from '@/components/DirectionArrow';
 import { useMessages } from '@/components/I18nProvider';
-import { GitHubIcon } from '@/components/icons';
+import { GitHubIcon, HeartIcon } from '@/components/icons';
 import { LandingDemo } from '@/components/LandingDemo';
 import { LandingInfo } from '@/components/LandingInfo';
 import { MenuButton } from '@/components/MenuButton';
@@ -29,7 +29,7 @@ import {
 import { format } from '@/lib/i18n/format';
 import { computeBestMove, prepareSolver } from '@/lib/solver/client';
 import { type MoveSuggestion } from '@/lib/solver/expectimax';
-import { REPO_URL, SITE_NAME } from '@/lib/site';
+import { DONATE_URL, REPO_URL, SITE_NAME } from '@/lib/site';
 import type { BoardReading } from '@/lib/vision/readBoard';
 
 type Phase = 'landing' | 'setup' | 'continue' | 'proposal' | 'gameover';
@@ -322,6 +322,14 @@ export function SolverApp({ languageSwitcher }: SolverAppProps) {
 
       {phase === 'landing' && (
         <div className="landing-bar">
+          <a
+            className="icon-link"
+            href={DONATE_URL}
+            aria-label={t.landing.donate}
+            title={t.landing.donateTitle}
+          >
+            <HeartIcon />
+          </a>
           <a
             className="icon-link"
             href={REPO_URL}
