@@ -72,7 +72,7 @@ export const viewport: Viewport = {
 export default async function RootLayout({ children, params }: LangParams & { children: ReactNode }) {
   const locale = await resolveLocale(params);
   const t = getMessages(locale);
-  const { htmlLang } = localeInfo(locale);
+  const { htmlLang, dir } = localeInfo(locale);
 
   // schema.org data for search engines. WebSite.name is what Google shows as the
   // site name in results (instead of "vercel.app"); WebApplication says it's a
@@ -97,7 +97,7 @@ export default async function RootLayout({ children, params }: LangParams & { ch
   };
 
   return (
-    <html lang={htmlLang} className={rubik.variable}>
+    <html lang={htmlLang} dir={dir} className={rubik.variable}>
       <body>
         <script
           type="application/ld+json"

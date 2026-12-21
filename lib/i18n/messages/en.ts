@@ -171,6 +171,10 @@ const en = {
   },
   footer: {
     language: 'Language',
+    /** The switcher's filter box: label and placeholder. */
+    search: 'Find a language',
+    /** Shown when the filter matches no language. */
+    noMatch: 'No matching language',
   },
 };
 

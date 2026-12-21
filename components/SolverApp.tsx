@@ -297,9 +297,12 @@ export function SolverApp({ languageSwitcher }: SolverAppProps) {
       {phase !== 'landing' && (
         <header className="topbar">
           <h1 className="topbar__heading">
+            {/* The name is Latin text that starts with a number: kept left to
+                right, or right-to-left pages show it as "AI Solver 2048". */}
             <button
               type="button"
               className="topbar__title"
+              dir="ltr"
               onClick={handleMenu}
               title={t.topbar.homeTitle}
             >
@@ -343,7 +346,9 @@ export function SolverApp({ languageSwitcher }: SolverAppProps) {
 
       {phase === 'landing' && (
         <div className="landing">
-          <h1 className="landing__title">{SITE_NAME}</h1>
+          <h1 className="landing__title" dir="ltr">
+            {SITE_NAME}
+          </h1>
           <p className="landing__subtitle">{t.tagline}</p>
           <LandingDemo />
           <div className="landing__actions">

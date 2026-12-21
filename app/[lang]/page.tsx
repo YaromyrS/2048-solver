@@ -7,10 +7,16 @@ import { getMessages } from '@/lib/i18n/messages';
 export default async function Page({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
+  const { footer } = getMessages(lang);
   return (
     <SolverApp
       languageSwitcher={
-        <LanguageSwitcher current={lang} label={getMessages(lang).footer.language} />
+        <LanguageSwitcher
+          current={lang}
+          label={footer.language}
+          searchLabel={footer.search}
+          noMatch={footer.noMatch}
+        />
       }
     />
   );

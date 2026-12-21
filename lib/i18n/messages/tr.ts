@@ -8,9 +8,9 @@ const tr: Messages = {
   meta: {
     title: '2048 AI Solver – 2048’de en iyi hamle, her hamlede tek dokunuş',
     description:
-      'Oynadığın 2048 oyunu için en iyi kaydırmayı söyleyen ücretsiz yapay zekâ. Tahtanı bir kez gir, sonra sadece her yeni karoya dokun. Tarayıcında çalışır.',
+      'Oynadığın 2048 oyunu için en iyi hamleyi söyleyen ücretsiz yapay zekâ. Tahtanı bir kez gir, sonra sadece her yeni karonun çıktığı yere dokun. Tarayıcında çalışır.',
   },
-  tagline: 'Tahtanı gir; yapay zekâ birkaç hamle ilerisini hesaplar ve en iyi kaydırmayı bulur.',
+  tagline: 'Tahtanı gir; yapay zekâ birkaç hamle ilerisini hesaplar ve en iyi hamleyi bulur.',
   directions: { up: 'yukarı', down: 'aşağı', left: 'sola', right: 'sağa' },
   directionLabels: { up: 'Yukarı', down: 'Aşağı', left: 'Sol', right: 'Sağ' },
   topbar: {
@@ -43,21 +43,21 @@ const tr: Messages = {
     steps: [
       '**Tahtanı gir.** Yeni oyun mu? İlk iki karona dokun. Zaten oynuyor musun? Tahtanı aktarmak için **Oyuna devam et** düğmesini kullan.',
       'Gerçek oyununda **yapay zekânın söylediği yöne kaydır**.',
-      '**Yeni karonun çıktığı yere dokun.** Her hamlede tek dokunuş; gerisini yapay zekâ takip eder.',
+      '**Yeni karonun çıktığı yere dokun.** Her hamlede tek dokunuş; gerisini yapay zekâ halleder.',
     ],
     faqHeading: 'Sorular',
     faq: [
       {
         q: 'Bu nasıl bir yapay zekâ?',
-        a: 'Bir sohbet botu değil, bir oyun arama algoritması. Her olası kaydırma için birkaç hamle ilerisine bakar, sıradaki 2 ya da 4’ün nerede çıkabileceğinin ortalamasını alır (expectimax araması) ve her konumu nneonneo’nun ünlü 2048 yapay zekâsındaki değerlendirme işleviyle puanlar.',
+        a: 'Bir sohbet botu değil, bir oyun arama algoritması. Her olası yön için birkaç hamle ilerisine bakar, sıradaki 2 ya da 4’ün nerede çıkabileceğinin ortalamasını alır (expectimax araması) ve her konumu nneonneo’nun ünlü 2048 yapay zekâsındaki değerlendirme işleviyle puanlar.',
       },
       {
         q: 'Hangi stratejiyi izliyor?',
-        a: 'Klasik olanı: en büyük karoyu bir köşede tutmak, diğerlerini arkasına büyükten küçüğe dizmek, bu sırada boş kareler ve hazır birleşmeler bırakmak. Hangi hamleleri seçtiğini izlemek, 2048’de kendin de hızla gelişmenin iyi bir yolu.',
+        a: 'Klasik olanı: en büyük karoyu bir köşede tutmak, diğerlerini yanına büyükten küçüğe dizmek, bu sırada boş kareler ve hazır birleşmeler bırakmak. Hangi hamleleri seçtiğini izlemek, 2048’de kendin de hızla gelişmenin iyi bir yolu.',
       },
       {
         q: '2048 oyunumla çalışır mı?',
-        a: 'Evet, her kaydırmada bir 2 ya da 4 eklenen standart 4×4 oyunsa: orijinal web sürümü ve çoğu mobil uygulama.',
+        a: 'Evet, her hamlede bir 2 ya da 4 eklenen standart 4×4 oyunsa: orijinal web sürümü ve çoğu mobil uygulama.',
       },
       {
         q: 'Tahtamı ekran görüntüsünden okuyabilir mi?',
@@ -123,7 +123,7 @@ const tr: Messages = {
     best: 'En iyi hamle: **{direction}** kaydır.',
     next: 'Bu hamleyi yap, sonra **vurgulanan** tahtada yeni karonun çıktığı yere dokun.',
     capWarn:
-      'Artık hiçbir hamle {next} karosunu engelleyemiyor; bu hamle onu oluşturur ve oyunu bitirir.',
+      '{next} karosundan artık kaçınılamıyor; bu hamle onu oluşturur ve oyunu bitirir.',
     now: 'Şimdi',
     tapSpot: 'Yeni karonun yerine dokun ↓',
     boardBefore: 'Hamleden önceki tahta',
@@ -159,6 +159,8 @@ const tr: Messages = {
   },
   footer: {
     language: 'Dil',
+    search: 'Dil ara',
+    noMatch: 'Eşleşen dil yok',
   },
 };
 

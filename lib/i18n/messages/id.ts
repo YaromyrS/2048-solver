@@ -4,7 +4,7 @@ const id: Messages = {
   meta: {
     title: '2048 AI Solver – Langkah terbaik di 2048, satu ketukan per langkah',
     description:
-      'AI gratis untuk 2048 yang memberi tahu arah geser terbaik untuk permainan yang sedang kamu mainkan. Masukkan papanmu sekali, lalu cukup ketuk setiap ubin baru. Berjalan di browser.',
+      'AI gratis untuk 2048 yang memberi tahu arah geser terbaik untuk permainan yang sedang kamu mainkan. Masukkan papanmu sekali, lalu cukup ketuk tempat setiap ubin baru muncul. Berjalan di browser.',
   },
   tagline: 'Masukkan papanmu — AI melihat beberapa langkah ke depan dan menemukan arah geser terbaik.',
   directions: { up: 'ke atas', down: 'ke bawah', left: 'ke kiri', right: 'ke kanan' },
@@ -39,17 +39,17 @@ const id: Messages = {
     steps: [
       '**Masukkan papanmu.** Permainan baru? Ketuk dua ubin pertamamu. Sudah bermain? Gunakan **Lanjutkan permainan** untuk menyalin papanmu.',
       '**Geser ke arah yang ditunjukkan AI** di permainanmu yang sebenarnya.',
-      '**Ketuk tempat ubin baru muncul.** Satu ketukan per langkah — sisanya dilacak AI.',
+      '**Ketuk tempat ubin baru muncul.** Satu ketukan per langkah — sisanya diurus AI.',
     ],
     faqHeading: 'Pertanyaan',
     faq: [
       {
         q: 'AI jenis apa ini?',
-        a: 'Pencarian permainan, bukan chatbot. Untuk setiap kemungkinan geser, AI melihat beberapa langkah ke depan, merata-ratakan posisi munculnya angka 2 atau 4 berikutnya (pencarian expectimax), dan menilai setiap posisi dengan heuristik dari AI 2048 terkenal buatan nneonneo.',
+        a: 'Algoritma pencarian untuk bermain game, bukan chatbot. Untuk setiap arah geser yang mungkin, AI melihat beberapa langkah ke depan, merata-ratakan posisi munculnya angka 2 atau 4 berikutnya (pencarian expectimax), dan menilai setiap posisi dengan heuristik dari AI 2048 terkenal buatan nneonneo.',
       },
       {
         q: 'Strategi apa yang dipakai?',
-        a: 'Strategi klasik: simpan ubin terbesar di satu sudut, ubin lain berbaris di belakangnya dari besar ke kecil, sambil menjaga petak kosong dan gabungan yang siap. Memperhatikan langkah yang dipilihnya adalah cara cepat untuk jadi lebih jago main 2048.',
+        a: 'Strategi klasik: simpan ubin terbesar di satu sudut, ubin lain berjajar di sebelahnya dari besar ke kecil, sambil menjaga petak kosong dan ubin yang siap digabung. Memperhatikan langkah yang dipilihnya adalah cara cepat untuk jadi lebih jago main 2048.',
       },
       {
         q: 'Apakah bisa dipakai untuk game 2048 saya?',
@@ -120,7 +120,7 @@ const id: Messages = {
     best: 'Langkah terbaik: geser **{direction}**.',
     next: 'Lakukan langkah itu, lalu ketuk tempat ubin baru muncul di papan yang **disorot**.',
     capWarn:
-      'Tidak ada lagi langkah yang menghindari {next} — langkah ini membentuknya dan mengakhiri permainan.',
+      '{next} tidak bisa dihindari lagi — langkah ini membentuknya dan mengakhiri permainan.',
     now: 'Sekarang',
     tapSpot: 'Ketuk tempat ubin baru ↓',
     boardBefore: 'Papan sebelum langkah',
@@ -156,6 +156,8 @@ const id: Messages = {
   },
   footer: {
     language: 'Bahasa',
+    search: 'Cari bahasa',
+    noMatch: 'Tidak ada bahasa yang cocok',
   },
 };
 

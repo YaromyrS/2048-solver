@@ -71,7 +71,7 @@ export function LandingDemo() {
       <div className="demo__content" aria-hidden="true">
         <span className="demo__badge">
           <span className="demo__glyph">{GLYPH[direction]}</span>{' '}
-          {format(t.demo.swipe, { direction: t.directions[direction] })}
+          <span className="demo__text">{format(t.demo.swipe, { direction: t.directions[direction] })}</span>
         </span>
         {/* key remounts the board each frame so the tick animation replays */}
         <div className="demo__board" key={frame}>
