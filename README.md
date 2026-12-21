@@ -31,18 +31,21 @@ end the game when a 2048 appears. You can raise or remove that limit under
 
 ## Languages
 
-The site is published in 13 languages: English at
-[`/`](https://2048-solver-ai.vercel.app), plus Spanish, French, German,
-Italian, Brazilian Portuguese, Turkish, Indonesian, Vietnamese, Ukrainian,
-Japanese, Korean and Traditional Chinese at `/es`, `/fr`, … `/zh-hant`. Each
+The site is published in 40 languages: English at
+[`/`](https://2048-solver-ai.vercel.app) and every other language at its own
+path, `/es`, `/fr`, … `/zh-hant`. Arabic, Hebrew, Persian and Urdu pages are
+laid out right to left, with the game board itself kept left to right. Each
 language is a static page with its own title and description, and every page
 lists all the others through `hreflang` links and the sitemap, so search
-engines show each searcher the version in their language.
+engines show each searcher the version in their language. The language
+switcher at the bottom of the page opens a grid of all languages with a filter
+box that also matches language names in English and in the page's language.
 
 To add a language, add an entry to `LOCALES` in `lib/i18n/locales.ts` and a
 messages file next to `lib/i18n/messages/en.ts`, then register it in
 `lib/i18n/messages/index.ts`. `npm test` checks that every language has the
-same keys and `{placeholders}` as English.
+same keys and `{placeholders}` as English, and that help text names buttons
+exactly as they are labelled.
 
 ## Development
 

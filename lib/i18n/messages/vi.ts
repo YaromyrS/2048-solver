@@ -4,7 +4,7 @@ const vi: Messages = {
   meta: {
     title: '2048 AI Solver – Nước đi tốt nhất trong 2048, mỗi nước chỉ một chạm',
     description:
-      'AI miễn phí cho 2048, cho bạn biết hướng vuốt tốt nhất trong ván đang chơi. Nhập bàn chơi một lần, sau đó chỉ cần chạm vào mỗi ô mới. Chạy ngay trên trình duyệt.',
+      'AI miễn phí cho 2048, cho bạn biết hướng vuốt tốt nhất trong ván đang chơi. Nhập bàn chơi một lần, sau đó chỉ cần chạm vào chỗ mỗi ô mới xuất hiện. Chạy ngay trên trình duyệt.',
   },
   tagline: 'Nhập bàn chơi của bạn — AI tính trước nhiều nước và tìm ra hướng vuốt tốt nhất.',
   directions: { up: 'lên', down: 'xuống', left: 'sang trái', right: 'sang phải' },
@@ -39,7 +39,7 @@ const vi: Messages = {
     steps: [
       '**Nhập bàn chơi.** Ván mới? Chạm vào hai ô đầu tiên. Đang chơi dở? Dùng **Tiếp tục ván** để chép lại bàn chơi.',
       '**Vuốt theo hướng AI chỉ** trong ván thật của bạn.',
-      '**Chạm vào chỗ ô mới xuất hiện.** Mỗi nước một chạm — AI theo dõi phần còn lại.',
+      '**Chạm vào chỗ ô mới xuất hiện.** Mỗi nước một chạm — AI lo phần còn lại.',
     ],
     faqHeading: 'Câu hỏi thường gặp',
     faq: [
@@ -49,7 +49,7 @@ const vi: Messages = {
       },
       {
         q: 'Nó theo chiến thuật nào?',
-        a: 'Chiến thuật kinh điển: giữ ô lớn nhất ở một góc, các ô khác xếp phía sau theo thứ tự giảm dần, đồng thời chừa ô trống và sẵn các cặp để gộp. Quan sát các nước nó chọn là cách nhanh để chính bạn chơi 2048 giỏi hơn.',
+        a: 'Chiến thuật kinh điển: giữ ô lớn nhất ở một góc, các ô khác xếp cạnh nó theo thứ tự giảm dần, đồng thời chừa ô trống và sẵn các cặp để gộp. Quan sát các nước nó chọn là cách nhanh để chính bạn chơi 2048 giỏi hơn.',
       },
       {
         q: 'Nó có dùng được với trò 2048 của tôi không?',
@@ -155,6 +155,8 @@ const vi: Messages = {
   },
   footer: {
     language: 'Ngôn ngữ',
+    search: 'Tìm ngôn ngữ',
+    noMatch: 'Không có ngôn ngữ phù hợp',
   },
 };
 

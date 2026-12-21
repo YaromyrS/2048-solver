@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import type { CSSProperties, KeyboardEvent, MouseEvent, PointerEvent } from 'react';
+import type { KeyboardEvent, MouseEvent, PointerEvent } from 'react';
 import { useMessages } from '@/components/I18nProvider';
 import { type Board as BoardType, type Position } from '@/lib/game/board';
 import { format } from '@/lib/i18n/format';
@@ -54,11 +54,6 @@ function fontSizeFor(value: number, variant: 'normal' | 'small'): number {
   return variant === 'small' ? Math.round(base * 0.6) : base;
 }
 
-const SMALL_SIZING: CSSProperties = {
-  ['--cell-size' as string]: '60px',
-  ['--gap' as string]: '8px',
-};
-
 /** Hold duration that counts as a long-press on touch. */
 const LONG_PRESS_MS = 450;
 
@@ -89,7 +84,6 @@ export function Board({
   cellHint,
 }: BoardProps) {
   const t = useMessages().board;
-  const style = variant === 'small' ? SMALL_SIZING : undefined;
   const press = useRef<PressState>({ timer: null, firedPos: null, lastPointerType: 'mouse' });
 
   const cancelLongPress = () => {
@@ -109,7 +103,7 @@ export function Board({
       : {};
 
   return (
-    <div className={`board board--${variant}`} style={style} {...a11y}>
+    <div className={`board board--${variant}`} {...a11y}>
       {board.map((row, r) =>
         row.map((value, c) => {
           const clickable = onCellClick !== undefined && (value === 0 || allowOverwrite);

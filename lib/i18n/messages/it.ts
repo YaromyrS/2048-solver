@@ -4,9 +4,9 @@ const it: Messages = {
   meta: {
     title: '2048 AI Solver – La mossa migliore a 2048, un tocco per mossa',
     description:
-      'IA gratuita per 2048 che ti dice lo scorrimento migliore nella partita che stai giocando. Inserisci la griglia una volta, poi tocca solo ogni nuova tessera. Funziona nel browser.',
+      'IA gratuita per 2048 che ti dice la mossa migliore nella partita che stai giocando. Inserisci la griglia una volta, poi tocca solo dove compare ogni nuova tessera. Funziona nel browser.',
   },
-  tagline: 'Inserisci la tua griglia: l’IA guarda diverse mosse avanti e trova lo scorrimento migliore.',
+  tagline: 'Inserisci la tua griglia: l’IA calcola diverse mosse in anticipo e trova la migliore.',
   directions: { up: 'verso l’alto', down: 'verso il basso', left: 'a sinistra', right: 'a destra' },
   directionLabels: { up: 'Su', down: 'Giù', left: 'Sinistra', right: 'Destra' },
   topbar: {
@@ -45,15 +45,15 @@ const it: Messages = {
     faq: [
       {
         q: 'Che tipo di IA è?',
-        a: 'Una ricerca di gioco, non un chatbot. Per ogni scorrimento possibile guarda diverse mosse avanti, fa la media dei punti in cui può comparire il prossimo 2 o 4 (ricerca expectimax) e valuta ogni posizione con l’euristica della famosa IA per 2048 di nneonneo.',
+        a: 'Un algoritmo di ricerca che gioca, non un chatbot. Per ogni direzione possibile calcola diverse mosse in anticipo, fa la media dei punti in cui può comparire il prossimo 2 o 4 (ricerca expectimax) e valuta ogni posizione con l’euristica della famosa IA per 2048 di nneonneo.',
       },
       {
         q: 'Che strategia segue?',
-        a: 'Quella classica: tenere la tessera più grande in un angolo con le altre allineate dietro in ordine decrescente, lasciando caselle libere e fusioni pronte. Osservare le mosse che sceglie è un modo rapido per migliorare a 2048 anche tu.',
+        a: 'Quella classica: tenere la tessera più grande in un angolo e allineare le altre accanto a lei in ordine decrescente, lasciando caselle libere e fusioni pronte. Osservare le mosse che sceglie è un modo rapido per migliorare a 2048 anche tu.',
       },
       {
         q: 'Funziona con il mio gioco 2048?',
-        a: 'Sì, se è il gioco standard 4×4 in cui ogni scorrimento aggiunge un 2 o un 4: la versione web originale e la maggior parte delle app per smartphone.',
+        a: 'Sì, se è il gioco standard 4×4 in cui ogni mossa aggiunge un 2 o un 4: la versione web originale e la maggior parte delle app per smartphone.',
       },
       {
         q: 'Può leggere la mia griglia da uno screenshot?',
@@ -101,7 +101,7 @@ const it: Messages = {
     readUnsure:
       'Tessere lette: {tiles}. Controlla quelle contornate ({unsure}), correggi quelle sbagliate e poi risolvi.',
     readOk: 'Tessere lette: {tiles}. Controlla che corrispondano alla tua partita e poi risolvi.',
-    capLifted: 'La tua partita ha già un {top}, quindi il limite delle tessere ora è disattivato.',
+    capLifted: 'La tua partita ha già un {top}, quindi il limite della tessera massima ora è disattivato.',
     noBoard:
       'Nessuna griglia di 2048 trovata in questa immagine. Usa uno screenshot che mostri tutta la griglia.',
     failed:
@@ -120,7 +120,7 @@ const it: Messages = {
   proposal: {
     best: 'Mossa migliore: scorri **{direction}**.',
     next: 'Fai questa mossa, poi tocca sulla griglia **evidenziata** il punto in cui è apparsa la nuova tessera.',
-    capWarn: 'Nessuna mossa evita più il {next}: questa lo forma e chiude la partita.',
+    capWarn: 'Non si può più evitare il {next}: questa mossa lo forma e chiude la partita.',
     now: 'Adesso',
     tapSpot: 'Tocca dove è apparsa la tessera ↓',
     boardBefore: 'Griglia prima della mossa',
@@ -151,12 +151,14 @@ const it: Messages = {
     summaryTitle: 'Imposta la tessera più alta che l’IA può formare',
     label: 'Numero massimo prima della fine',
     noLimit: 'Nessun limite',
-    hintNoLimit: 'Nessun limite: l’IA gioca al massimo per la tessera più alta.',
+    hintNoLimit: 'Nessun limite: l’IA punta alla tessera più alta possibile.',
     hintCap:
       'L’IA gioca fino a {cap} e forma il {next}, che chiude la partita, solo quando non c’è altra mossa.',
   },
   footer: {
     language: 'Lingua',
+    search: 'Cerca una lingua',
+    noMatch: 'Nessuna lingua corrispondente',
   },
 };
 

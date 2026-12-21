@@ -5,10 +5,10 @@ const pt: Messages = {
   meta: {
     title: '2048 AI Solver – A melhor jogada no 2048, um toque por jogada',
     description:
-      'IA grátis para 2048 que mostra o melhor deslize na partida que você está jogando. Insira seu tabuleiro uma vez e depois é só tocar em cada peça nova. Funciona no seu navegador.',
+      'IA grátis para 2048 que mostra a melhor jogada na partida que você está jogando. Insira seu tabuleiro uma vez e depois é só tocar onde cada peça nova aparecer. Funciona no seu navegador.',
   },
   tagline:
-    'Insira seu tabuleiro: a IA analisa várias jogadas à frente e encontra o melhor deslize para você.',
+    'Insira seu tabuleiro: a IA analisa várias jogadas à frente e encontra a melhor jogada para você.',
   directions: {
     up: 'para cima',
     down: 'para baixo',
@@ -46,25 +46,25 @@ const pt: Messages = {
     steps: [
       '**Insira seu tabuleiro.** Jogo novo? Toque nas suas duas primeiras peças. Já está jogando? Use **Continuar jogo** para copiar seu tabuleiro.',
       '**Deslize para onde a IA indicar** no seu jogo de verdade.',
-      '**Toque onde a peça nova apareceu.** Um toque por jogada: a IA acompanha o resto.',
+      '**Toque onde a peça nova apareceu.** Um toque por jogada: a IA cuida do resto.',
     ],
     faqHeading: 'Perguntas',
     faq: [
       {
         q: 'Que tipo de IA é essa?',
-        a: 'Uma busca de jogo, não um chatbot. Para cada deslize possível, ela olha várias jogadas à frente, faz a média de onde o próximo 2 ou 4 pode aparecer (busca expectimax) e pontua cada posição com a heurística da famosa IA de 2048 do nneonneo.',
+        a: 'Um algoritmo de busca feito para jogar, não um chatbot. Para cada movimento possível, ela analisa várias jogadas à frente, calcula a média entre todos os lugares onde o próximo 2 ou 4 pode aparecer (busca expectimax) e pontua cada posição com a heurística da famosa IA de 2048 do nneonneo.',
       },
       {
         q: 'Que estratégia ela segue?',
-        a: 'A clássica: manter a maior peça em um canto, com as outras alinhadas atrás dela em ordem decrescente, deixando casas livres e junções prontas. Observar as jogadas que ela escolhe é um jeito rápido de você mesmo melhorar no 2048.',
+        a: 'A clássica: manter a maior peça em um canto e enfileirar as outras ao lado dela em ordem decrescente, sempre deixando casas livres e peças prontas para juntar. Observar as jogadas que ela escolhe é um jeito rápido de você mesmo melhorar no 2048.',
       },
       {
         q: 'Funciona com o meu jogo de 2048?',
-        a: 'Sim, se for o jogo padrão 4×4 em que cada deslize adiciona um 2 ou um 4: a versão web original e a maioria dos apps de celular.',
+        a: 'Sim, se for o jogo padrão 4×4 em que cada jogada faz surgir um 2 ou um 4: a versão web original e a maioria dos apps de celular.',
       },
       {
         q: 'Ela consegue ler meu tabuleiro de uma captura de tela?',
-        a: 'Sim. Escolha **Continuar jogo** e importe uma captura de tela do seu jogo (ou cole uma). Ela lê o 2048 original e o play2048.co, no modo claro ou escuro. Confira o tabuleiro antes de resolver: as peças sobre as quais ela não tinha certeza ficam contornadas.',
+        a: 'Sim. Escolha **Continuar jogo** e importe uma captura de tela do seu jogo (ou cole uma). Ela lê o 2048 original e o play2048.co, no modo claro ou escuro. Confira o tabuleiro antes de resolver: as peças de que ela não tem certeza aparecem com um contorno.',
       },
       {
         q: 'É grátis? Meu tabuleiro é enviado para algum lugar?',
@@ -106,9 +106,9 @@ const pt: Messages = {
       'Preencha o tabuleiro a partir de uma captura de tela do seu jogo. Ela é lida neste aparelho e nunca enviada.',
     pasteHint: 'ou cole uma com Ctrl+V',
     readUnsure:
-      'Peças lidas: {tiles}. Confira as contornadas ({unsure}), corrija as erradas e depois resolva.',
+      'Peças lidas: {tiles}. Confira as que têm contorno ({unsure}), corrija as erradas e depois resolva.',
     readOk: 'Peças lidas: {tiles}. Confira se batem com o seu jogo e depois resolva.',
-    capLifted: 'Seu jogo já tem um {top}, então o limite de peças foi desligado.',
+    capLifted: 'Seu jogo já tem um {top}, então o limite da maior peça foi desativado.',
     noBoard:
       'Não foi possível encontrar um tabuleiro de 2048 nessa imagem. Use uma captura que mostre o tabuleiro inteiro.',
     failed: 'Algo deu errado ao ler essa imagem. Tente outra captura de tela.',
@@ -126,14 +126,14 @@ const pt: Messages = {
   proposal: {
     best: 'Melhor jogada: deslize **{direction}**.',
     next: 'Faça essa jogada e depois toque, no tabuleiro **destacado**, onde a peça nova apareceu.',
-    capWarn: 'Nenhuma jogada evita mais o {next}: esta o forma e encerra o jogo.',
+    capWarn: 'Não dá mais para evitar o {next}: esta jogada o forma e encerra o jogo.',
     now: 'Agora',
     tapSpot: 'Toque onde a peça nova surgiu ↓',
     boardBefore: 'Tabuleiro antes da jogada',
     boardAfter: 'Tabuleiro depois da jogada: toque onde a peça nova apareceu',
-    cellHint: 'Toque: um novo {value} aqui. Toque longo ou clique direito: um {alt}',
+    cellHint: 'Toque: um novo {value} aqui. Toque longo ou clique com o botão direito: um {alt}',
     newTileValue: 'Valor da peça nova',
-    tapHint: 'O toque coloca **{value}**; o toque longo (ou clique direito) coloca **{alt}**.',
+    tapHint: 'O toque coloca **{value}**; o toque longo (ou clique com o botão direito) coloca **{alt}**.',
     selectorLabel: 'Valor da peça nova',
     selectorTitle: 'A peça nova é um {value}',
   },
@@ -156,12 +156,14 @@ const pt: Messages = {
     summaryTitle: 'Defina a maior peça que a IA pode formar',
     label: 'Número máximo antes do fim do jogo',
     noLimit: 'Sem limite',
-    hintNoLimit: 'Sem limite: a IA joga com tudo pela maior peça.',
+    hintNoLimit: 'Sem limite: a IA tenta chegar à maior peça possível.',
     hintCap:
       'A IA joga até {cap} e só forma o {next}, que encerra o jogo, quando não existe outra jogada.',
   },
   footer: {
     language: 'Idioma',
+    search: 'Buscar idioma',
+    noMatch: 'Nenhum idioma encontrado',
   },
 };
 

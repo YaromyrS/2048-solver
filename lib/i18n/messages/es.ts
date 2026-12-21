@@ -4,10 +4,10 @@ const es: Messages = {
   meta: {
     title: '2048 AI Solver – La mejor jugada en 2048, un toque por jugada',
     description:
-      'IA gratuita para 2048 que te dice el mejor deslizamiento en la partida que estás jugando. Introduce tu tablero una vez y luego solo toca cada ficha nueva. Funciona en tu navegador.',
+      'IA gratuita para 2048 que te dice el mejor movimiento en la partida que estás jugando. Introduce tu tablero una vez y luego solo toca donde aparezca cada ficha nueva. Funciona en tu navegador.',
   },
   tagline:
-    'Introduce tu tablero: la IA calcula varias jugadas por adelantado y te da el mejor deslizamiento.',
+    'Introduce tu tablero: la IA calcula varias jugadas por adelantado y te da el mejor movimiento.',
   directions: { up: 'hacia arriba', down: 'hacia abajo', left: 'a la izquierda', right: 'a la derecha' },
   directionLabels: { up: 'Arriba', down: 'Abajo', left: 'Izquierda', right: 'Derecha' },
   topbar: {
@@ -46,15 +46,15 @@ const es: Messages = {
     faq: [
       {
         q: '¿Qué tipo de IA es?',
-        a: 'Una búsqueda de juego, no un chatbot. Para cada deslizamiento posible mira varias jugadas por adelantado, promedia dónde podría aparecer el siguiente 2 o 4 (búsqueda expectimax) y puntúa cada posición con la heurística de la conocida IA de 2048 de nneonneo.',
+        a: 'Un algoritmo de búsqueda que juega, no un chatbot. Para cada movimiento posible calcula varias jugadas por adelantado, promedia entre todas las casillas donde podría aparecer el siguiente 2 o 4 (búsqueda expectimax) y puntúa cada posición con la heurística de la conocida IA de 2048 de nneonneo.',
       },
       {
         q: '¿Qué estrategia sigue?',
-        a: 'La clásica: mantener la ficha más grande en una esquina con las demás alineadas detrás en orden descendente, dejando casillas libres y fusiones preparadas. Fijarte en las jugadas que elige es una forma rápida de mejorar tú mismo en 2048.',
+        a: 'La clásica: mantener la ficha más grande en una esquina y colocar las demás a su lado en orden descendente, dejando casillas libres y fusiones preparadas. Fijarte en las jugadas que elige es una forma rápida de mejorar tú mismo en 2048.',
       },
       {
         q: '¿Funciona con mi juego de 2048?',
-        a: 'Sí, si es el juego estándar de 4×4 en el que cada deslizamiento añade un 2 o un 4: la versión web original y la mayoría de apps para móvil.',
+        a: 'Sí, si es el juego estándar de 4×4 en el que cada movimiento añade un 2 o un 4: la versión web original y la mayoría de apps para móvil.',
       },
       {
         q: '¿Puede leer mi tablero desde una captura de pantalla?',
@@ -102,7 +102,7 @@ const es: Messages = {
     readUnsure:
       'Fichas leídas: {tiles}. Revisa las marcadas ({unsure}), corrige las que estén mal y luego resuelve.',
     readOk: 'Fichas leídas: {tiles}. Comprueba que coinciden con tu partida y luego resuelve.',
-    capLifted: 'Tu partida ya tiene un {top}, así que el límite de fichas se ha desactivado.',
+    capLifted: 'Tu partida ya tiene un {top}, así que el límite de la ficha más alta se ha desactivado.',
     noBoard:
       'No se encontró un tablero de 2048 en esa imagen. Usa una captura que muestre el tablero completo.',
     failed: 'Algo salió mal al leer esa imagen. Prueba con otra captura.',
@@ -119,12 +119,12 @@ const es: Messages = {
   },
   proposal: {
     best: 'Mejor jugada: desliza **{direction}**.',
-    next: 'Haz esa jugada y luego toca en el tablero **resaltado** dónde apareció la ficha nueva.',
-    capWarn: 'Ya ninguna jugada evita el {next}: esta lo forma y termina la partida.',
+    next: 'Haz esa jugada y luego toca en el tablero **resaltado** donde apareció la ficha nueva.',
+    capWarn: 'Ya no se puede evitar el {next}: esta jugada lo forma y termina la partida.',
     now: 'Ahora',
-    tapSpot: 'Toca dónde salió la ficha nueva ↓',
+    tapSpot: 'Toca donde salió la ficha nueva ↓',
     boardBefore: 'Tablero antes de la jugada',
-    boardAfter: 'Tablero después de la jugada: toca dónde apareció la ficha nueva',
+    boardAfter: 'Tablero después de la jugada: toca donde apareció la ficha nueva',
     cellHint: 'Toque: un {value} nuevo aquí. Pulsación larga o clic derecho: un {alt}',
     newTileValue: 'Valor de la ficha nueva',
     tapHint: 'Un toque coloca **{value}**; una pulsación larga (o clic derecho) coloca **{alt}**.',
@@ -150,12 +150,14 @@ const es: Messages = {
     summaryTitle: 'Elige la ficha más alta que puede formar la IA',
     label: 'Número máximo antes del final de la partida',
     noLimit: 'Sin límite',
-    hintNoLimit: 'Sin límite: la IA juega a por la ficha más alta posible.',
+    hintNoLimit: 'Sin límite: la IA busca la ficha más alta posible.',
     hintCap:
       'La IA juega hasta {cap} y solo forma el {next}, que termina la partida, cuando no queda otra jugada.',
   },
   footer: {
     language: 'Idioma',
+    search: 'Buscar idioma',
+    noMatch: 'Ningún idioma coincide',
   },
 };
 

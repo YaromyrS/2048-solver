@@ -18,11 +18,11 @@ function frenchSpacing<T>(value: T): T {
 
 const fr: Messages = frenchSpacing({
   meta: {
-    title: '2048 AI Solver – Le meilleur coup au 2048, une touche par coup',
+    title: '2048 AI Solver – Le meilleur coup au 2048, un appui par coup',
     description:
-      'IA gratuite pour 2048 qui vous indique le meilleur glissement dans la partie que vous jouez. Saisissez votre grille une fois, puis touchez simplement chaque nouvelle tuile. Fonctionne dans votre navigateur.',
+      'IA gratuite pour 2048 qui vous indique le meilleur coup dans la partie que vous jouez. Saisissez votre grille une fois, puis touchez simplement l’endroit où apparaît chaque nouvelle tuile. Fonctionne dans votre navigateur.',
   },
-  tagline: 'Saisissez votre grille : l’IA anticipe plusieurs coups et trouve le meilleur glissement.',
+  tagline: 'Saisissez votre grille : l’IA calcule plusieurs coups à l’avance et trouve le meilleur.',
   directions: {
     up: 'vers le haut',
     down: 'vers le bas',
@@ -61,21 +61,21 @@ const fr: Messages = frenchSpacing({
     steps: [
       '**Saisissez votre grille.** Nouvelle partie ? Touchez vos deux premières tuiles. Déjà en train de jouer ? Utilisez **Reprendre une partie** pour recopier votre grille.',
       '**Glissez dans le sens indiqué par l’IA** dans votre vraie partie.',
-      '**Touchez l’endroit où la nouvelle tuile est apparue.** Une touche par coup : l’IA suit le reste.',
+      '**Touchez l’endroit où la nouvelle tuile est apparue.** Un seul appui par coup : l’IA s’occupe du reste.',
     ],
     faqHeading: 'Questions',
     faq: [
       {
         q: 'Quel genre d’IA est-ce ?',
-        a: 'Une recherche de jeu, pas un chatbot. Pour chaque glissement possible, elle anticipe plusieurs coups, fait la moyenne des endroits où le prochain 2 ou 4 peut apparaître (recherche expectimax) et évalue chaque position avec l’heuristique de la célèbre IA 2048 de nneonneo.',
+        a: 'Un algorithme de recherche qui joue, pas un chatbot. Pour chaque direction possible, elle anticipe plusieurs coups, fait la moyenne sur tous les endroits où le prochain 2 ou 4 peut apparaître (recherche expectimax) et évalue chaque position avec l’heuristique de la célèbre IA 2048 de nneonneo.',
       },
       {
         q: 'Quelle stratégie suit-elle ?',
-        a: 'La stratégie classique : garder la plus grosse tuile dans un coin, les autres alignées derrière par ordre décroissant, tout en gardant des cases libres et des fusions prêtes. Observer les coups qu’elle choisit est un bon moyen de progresser vous-même au 2048.',
+        a: 'La stratégie classique : garder la plus grosse tuile dans un coin et aligner les autres à côté d’elle par ordre décroissant, tout en gardant des cases libres et des fusions prêtes. Observer les coups qu’elle choisit est un bon moyen de progresser vous-même au 2048.',
       },
       {
         q: 'Est-ce que ça marche avec mon jeu 2048 ?',
-        a: 'Oui, s’il s’agit du jeu standard en 4×4 où chaque glissement ajoute un 2 ou un 4 : la version web originale et la plupart des applis mobiles.',
+        a: 'Oui, s’il s’agit du jeu standard en 4×4 où chaque coup ajoute un 2 ou un 4 : la version web originale et la plupart des applis mobiles.',
       },
       {
         q: 'Peut-elle lire ma grille depuis une capture d’écran ?',
@@ -144,12 +144,12 @@ const fr: Messages = frenchSpacing({
     next: 'Jouez ce coup, puis touchez sur la grille **en surbrillance** l’endroit où la nouvelle tuile est apparue.',
     capWarn: 'Plus aucun coup n’évite le {next} : celui-ci le forme et termine la partie.',
     now: 'Maintenant',
-    tapSpot: 'Touchez la place de la nouvelle tuile ↓',
+    tapSpot: 'Touchez l’emplacement de la nouvelle tuile ↓',
     boardBefore: 'Grille avant le coup',
     boardAfter: 'Grille après le coup : touchez l’endroit où la nouvelle tuile est apparue',
     cellHint: 'Toucher : un nouveau {value} ici. Appui long ou clic droit : un {alt}',
     newTileValue: 'Valeur de la nouvelle tuile',
-    tapHint: 'Une touche place un **{value}** ; un appui long (ou un clic droit) place un **{alt}**.',
+    tapHint: 'Un appui place un **{value}** ; un appui long (ou un clic droit) place un **{alt}**.',
     selectorLabel: 'Valeur de la nouvelle tuile',
     selectorTitle: 'La nouvelle tuile est un {value}',
   },
@@ -172,12 +172,14 @@ const fr: Messages = frenchSpacing({
     summaryTitle: 'Choisir la plus grosse tuile que l’IA peut former',
     label: 'Nombre maximal avant la fin de la partie',
     noLimit: 'Sans limite',
-    hintNoLimit: 'Sans limite : l’IA joue à fond pour la plus grosse tuile.',
+    hintNoLimit: 'Sans limite : l’IA vise la plus grosse tuile possible.',
     hintCap:
       'L’IA joue jusqu’à {cap} et ne forme le {next}, qui termine la partie, que lorsqu’il n’y a pas d’autre coup.',
   },
   footer: {
     language: 'Langue',
+    search: 'Rechercher une langue',
+    noMatch: 'Aucune langue ne correspond',
   },
 });
 

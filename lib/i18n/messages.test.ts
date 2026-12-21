@@ -45,8 +45,34 @@ describe('translations', () => {
           expect(text.split('**').length % 2, `${path}: unbalanced **`).toBe(1);
         }
       });
+
+      // Help text points at buttons by their bold label, so a reworded button
+      // has to be reworded in the help text too.
+      it('names buttons in help text exactly as the buttons are labelled', () => {
+        for (const key of BUTTONS) {
+          const en = `**${english.get(key)}**`;
+          const own = `**${strings.get(key)}**`;
+          for (const [path, text] of english) {
+            if (text.includes(en)) expect(strings.get(path), `${path} should say ${own}`).toContain(own);
+          }
+        }
+      });
     });
   }
+});
+
+/** Buttons that help text refers to by name. */
+const BUTTONS = ['landing.continue', 'advanced.summary', 'palette.erase'];
+
+describe('locales', () => {
+  it('have unique codes, html langs, hreflangs and names', () => {
+    for (const field of ['code', 'htmlLang', 'name'] as const) {
+      const values = LOCALES.map((l) => l[field]);
+      expect(new Set(values).size, field).toBe(values.length);
+    }
+    const hreflangs = LOCALES.flatMap((l) => l.hreflang);
+    expect(new Set(hreflangs).size).toBe(hreflangs.length);
+  });
 });
 
 describe('format', () => {

@@ -4,9 +4,9 @@ const de: Messages = {
   meta: {
     title: '2048 AI Solver – der beste nächste Zug in 2048, ein Tippen pro Zug',
     description:
-      'Kostenlose 2048-KI, die dir den besten Wisch für dein laufendes Spiel verrät. Gib dein Spielfeld einmal ein und tippe danach nur noch jede neue Kachel an. Läuft im Browser.',
+      'Kostenlose 2048-KI, die dir den besten Zug für dein laufendes Spiel verrät. Gib dein Spielfeld einmal ein und tippe danach nur noch jede neue Kachel an. Läuft im Browser.',
   },
-  tagline: 'Gib dein Spielfeld ein – die KI rechnet mehrere Züge voraus und findet den besten Wisch.',
+  tagline: 'Gib dein Spielfeld ein – die KI rechnet mehrere Züge voraus und findet den besten.',
   directions: { up: 'nach oben', down: 'nach unten', left: 'nach links', right: 'nach rechts' },
   directionLabels: { up: 'Oben', down: 'Unten', left: 'Links', right: 'Rechts' },
   topbar: {
@@ -40,21 +40,21 @@ const de: Messages = {
     steps: [
       '**Gib dein Spielfeld ein.** Neues Spiel? Tippe deine ersten zwei Kacheln an. Spielst du schon? Übertrage dein Spielfeld mit **Spiel fortsetzen**.',
       '**Wische in die Richtung, die die KI angibt,** in deinem echten Spiel.',
-      '**Tippe dort, wo die neue Kachel erschienen ist.** Ein Tippen pro Zug – den Rest verfolgt die KI.',
+      '**Tippe dort, wo die neue Kachel erschienen ist.** Ein Tippen pro Zug – um den Rest kümmert sich die KI.',
     ],
     faqHeading: 'Fragen',
     faq: [
       {
         q: 'Was für eine KI ist das?',
-        a: 'Eine Spielbaumsuche, kein Chatbot. Für jeden möglichen Wisch rechnet sie mehrere Züge voraus, mittelt darüber, wo die nächste 2 oder 4 erscheinen kann (Expectimax-Suche), und bewertet jede Stellung mit der Heuristik aus der bekannten 2048-KI von nneonneo.',
+        a: 'Eine Spielbaumsuche, kein Chatbot. Für jede mögliche Richtung rechnet sie mehrere Züge voraus, mittelt darüber, wo die nächste 2 oder 4 erscheinen kann (Expectimax-Suche), und bewertet jede Stellung mit der Heuristik aus der bekannten 2048-KI von nneonneo.',
       },
       {
         q: 'Welche Strategie verfolgt sie?',
-        a: 'Die klassische: die größte Kachel in einer Ecke halten, die anderen absteigend dahinter aufreihen und dabei Felder frei und Verschmelzungen bereithalten. Wer zusieht, welche Züge sie wählt, wird schnell selbst besser in 2048.',
+        a: 'Die klassische: die größte Kachel in einer Ecke halten, die anderen absteigend daneben aufreihen und dabei Felder frei und Verschmelzungen bereithalten. Wer zusieht, welche Züge sie wählt, wird schnell selbst besser in 2048.',
       },
       {
         q: 'Funktioniert das mit meinem 2048-Spiel?',
-        a: 'Ja, wenn es das übliche 4×4-Spiel ist, bei dem jeder Wisch eine 2 oder 4 hinzufügt – die originale Webversion und die meisten Handy-Apps.',
+        a: 'Ja, wenn es das übliche 4×4-Spiel ist, bei dem nach jedem Zug eine 2 oder 4 erscheint – die originale Webversion und die meisten Handy-Apps.',
       },
       {
         q: 'Kann sie mein Spielfeld aus einem Screenshot lesen?',
@@ -103,7 +103,7 @@ const de: Messages = {
       'Gelesene Kacheln: {tiles}. Prüfe die umrandeten ({unsure}), korrigiere falsche und lass dann lösen.',
     readOk:
       'Gelesene Kacheln: {tiles}. Prüfe, ob sie mit deinem Spiel übereinstimmen, und lass dann lösen.',
-    capLifted: 'Dein Spiel hat schon eine {top}, daher ist das Kachel-Limit jetzt aus.',
+    capLifted: 'Dein Spiel hat schon eine {top}, daher ist das Kachel-Limit jetzt deaktiviert.',
     noBoard:
       'In diesem Bild wurde kein 2048-Spielfeld gefunden. Nimm einen Screenshot, der das ganze Spielfeld zeigt.',
     failed:
@@ -122,7 +122,7 @@ const de: Messages = {
   proposal: {
     best: 'Bester Zug: **{direction}** wischen.',
     next: 'Mach diesen Zug und tippe dann im **hervorgehobenen** Spielfeld dort, wo die neue Kachel erschienen ist.',
-    capWarn: 'Kein Zug vermeidet die {next} mehr – dieser bildet sie und beendet das Spiel.',
+    capWarn: 'Die {next} lässt sich nicht mehr vermeiden – dieser Zug bildet sie und beendet das Spiel.',
     now: 'Jetzt',
     tapSpot: 'Tippe auf die neue Kachel ↓',
     boardBefore: 'Spielfeld vor dem Zug',
@@ -152,12 +152,14 @@ const de: Messages = {
     summaryTitle: 'Die höchste Kachel festlegen, die die KI bilden darf',
     label: 'Höchste Zahl vor Spielende',
     noLimit: 'Kein Limit',
-    hintNoLimit: 'Kein Limit – die KI spielt voll auf die höchste Kachel.',
+    hintNoLimit: 'Kein Limit – die KI spielt auf die höchstmögliche Kachel.',
     hintCap:
       'Die KI spielt bis {cap} und bildet die {next}, die das Spiel beendet, nur wenn kein anderer Zug bleibt.',
   },
   footer: {
     language: 'Sprache',
+    search: 'Sprache suchen',
+    noMatch: 'Keine passende Sprache',
   },
 };
 

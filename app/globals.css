@@ -269,7 +269,7 @@ body {
 .advanced__summary::before {
   content: '▸';
   display: inline-block;
-  margin-right: 7px;
+  margin-inline-end: 7px;
   transition: transform 0.15s ease;
 }
 
@@ -297,7 +297,7 @@ body {
   align-items: flex-start;
   gap: 8px;
   max-width: 300px;
-  text-align: left;
+  text-align: start;
 }
 
 /* Game screen: the panel drops down under the toggle, over the boards, so
@@ -309,7 +309,7 @@ body {
 .advanced--popover .advanced__body {
   position: absolute;
   top: 100%;
-  right: 0;
+  inset-inline-end: 0;
   z-index: 10;
   width: 300px;
   max-width: calc(100vw - 32px);
@@ -440,7 +440,7 @@ body {
 .demo__pause {
   position: absolute;
   top: 10px;
-  right: 10px;
+  inset-inline-end: 10px;
   width: 32px;
   height: 32px;
   padding: 0;
@@ -473,6 +473,13 @@ body {
   padding: 4px 14px;
   border-radius: 999px;
   letter-spacing: 0.2px;
+}
+
+/* Some languages start the badge with the direction ("nach links wischen",
+   "sola kaydır"); a label still starts with a capital, like "Swipe left".
+   CSS capitalises by the page's language, so Turkish i becomes İ. */
+.demo__text::first-letter {
+  text-transform: uppercase;
 }
 
 .demo__glyph {
@@ -546,7 +553,7 @@ body {
   margin-top: 36px;
   padding-top: 26px;
   border-top: 2px solid var(--accent-soft);
-  text-align: left;
+  text-align: start;
   /* No single word stranded on the last line of a step or answer. */
   text-wrap: pretty;
 }
@@ -563,7 +570,7 @@ body {
 
 .info__steps {
   margin: 0;
-  padding-left: 22px;
+  padding-inline-start: 22px;
   font-size: 15px;
   line-height: 1.55;
 }
@@ -594,6 +601,12 @@ body {
   padding: var(--gap);
   background: var(--board-bg);
   border-radius: 8px;
+}
+
+/* The demo and the Now/After boards: 4 × 60px cells + 5 × 8px gaps = 280px. */
+.board--small {
+  --cell-size: 60px;
+  --gap: 8px;
 }
 
 .cell {
@@ -1038,53 +1051,114 @@ body {
   height: 16px;
 }
 
-.lang-switch__list {
-  list-style: none;
-  margin: 6px 0 0;
-  padding: 10px 12px;
-  max-width: 420px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2px 14px;
+/* The open switcher: a filter box over a grid of every language's own name. */
+.lang-switch__panel {
+  margin-top: 6px;
+  padding: 10px;
+  width: min(560px, calc(100vw - 32px));
   background: var(--accent-soft);
-  border-radius: 8px;
+  border-radius: 10px;
+  text-align: start;
 }
 
-.lang-switch__list a {
-  display: inline-block;
-  padding: 4px 2px;
-  /* the list sits on the --accent-soft tint */
-  color: var(--accent-text);
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.lang-switch__list a:hover {
-  text-decoration: underline;
-}
-
-.lang-switch__list a:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 2px;
-  border-radius: 4px;
-}
-
-.lang-switch__list a[aria-current='page'] {
+.lang-switch__search {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 15px;
   color: var(--text);
-  text-decoration: underline;
+  background: var(--surface);
+  border: 1px solid var(--track);
+  border-radius: 6px;
+}
+
+.lang-switch__search:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* 4 columns on wide screens, 2 on phones; the longest name, "Bahasa Indonesia",
+   still fits a phone column. */
+.lang-switch__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
+  gap: 2px 6px;
+}
+
+.lang-switch__grid a {
+  display: block;
+  /* 32px tall rows: well over the 24px minimum tap target (WCAG 2.5.8) */
+  padding: 6px 8px;
+  border-radius: 6px;
+  /* the grid sits on the --accent-soft tint */
+  color: var(--accent-text);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: start;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.lang-switch__grid a:hover {
+  background: var(--surface);
+}
+
+.lang-switch__grid a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -1px;
+}
+
+.lang-switch__grid a[aria-current='page'] {
+  color: var(--text);
+  background: var(--surface);
+}
+
+.lang-switch__grid a[aria-current='page']::after {
+  content: ' ✓';
+}
+
+.lang-switch__empty {
+  margin: 4px 8px;
+  font-size: 14px;
+}
+
+.lang-switch__empty:empty {
+  display: none;
 }
 
 /* Rubik has no Vietnamese letters (ạ, ầ, ữ…), and mixing it with a fallback
-   font inside one word looks broken, so Vietnamese uses system fonts only. */
-body:lang(vi) {
-  font-family: "Helvetica Neue", Arial, sans-serif;
+   font inside one word looks broken, so Vietnamese uses system fonts only.
+   Rubik's Arabic letters may also miss some Persian and Urdu ones, which
+   would break the joined script the same way. */
+body:is(:lang(vi), :lang(fa), :lang(ur)) {
+  font-family: "Helvetica Neue", Arial, "Segoe UI", Tahoma, sans-serif;
 }
 
 /* ...but the brand name and the tile numbers have no such letters, so they
    keep Rubik and look the same in every language. */
-body:lang(vi) :is(.landing__title, .topbar__title, .board, .tile) {
+body:is(:lang(vi), :lang(fa), :lang(ur)) :is(.landing__title, .topbar__title, .board, .tile) {
   font-family: var(--font-rubik), "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---- right-to-left pages (Arabic, Persian, Hebrew, Urdu) ---- */
+
+/* The board is a picture of the real game, so it never mirrors: its first
+   column stays on the left, where "swipe left" sends the tiles. */
+.board {
+  direction: ltr;
+}
+
+[dir='rtl'] .advanced__summary::before {
+  content: '◂';
+}
+
+[dir='rtl'] .advanced[open] .advanced__summary::before {
+  transform: rotate(-90deg);
 }
 
 /* ---- responsive ---- */
@@ -1138,4 +1212,14 @@ body:lang(vi) :is(.landing__title, .topbar__title, .board, .tile) {
 
 @media (max-width: 400px) {
   .topbar__title { font-size: 21px; }
+}
+
+/* On 320px phones the demo's frame (2 × 20px padding + 4px border) around its
+   280px board is wider than the 288px between the page margins, which scrolled
+   the whole landing sideways. The frame tightens and the board shrinks to fit. */
+@media (max-width: 359px) {
+  .demo { padding-inline: 10px; }
+  .demo .board--small {
+    --cell-size: min(60px, calc((100vw - 32px - 24px - 5 * 8px) / 4));
+  }
 }
